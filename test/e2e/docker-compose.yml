@@ -45,7 +45,7 @@ services:
     networks: [a7-test]
 
   gateway:
-    image: api7/api7-ee-3-gateway:${GATEWAY_VERSION:-3.9.6}
+    image: api7/api-gateway:${GATEWAY_VERSION:-3.9.6}
     restart: always
     volumes:
       - ./gateway_conf/config.yaml:/usr/local/apisix/conf/config.yaml:ro
